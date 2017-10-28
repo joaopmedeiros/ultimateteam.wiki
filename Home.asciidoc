@@ -1,10 +1,16 @@
 Welcome to the ultimateteam wiki!
 
+EQUIPE-
+angelo calebe, marcelo azevedo, joao paulo, gabriel brunichaki, jhonata peres.
+
 ESCOPO
 App Web Repsonsivo para desafiar amigos e armazenar resultados. Com possibilidade de propor apostas, ver rankink e estatisticas das partidas passadas.
 
 METODOLOGIA DE DESENVOLVIMENTO
 Ágil - SCRUM.
+
+MOCKUPS
+( Colocar fotos do rabiscos frames // em ordem e explicando cada um) Se possivel refazer mockups digitalmente.
 
 FERRAMENTAS-
 TRELLO- para organizar as user stories / KANBAN
