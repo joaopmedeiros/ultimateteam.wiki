@@ -16,6 +16,9 @@ FERRAMENTAS-
 TRELLO- para organizar as user stories / KANBAN
 
 
+BIBLIOTECAS
+tesseract - para reconhecimento do placar pela camera.
+
 HOOSPEDADO
 (   ) ????
 
